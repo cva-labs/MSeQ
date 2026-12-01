@@ -1,0 +1,22 @@
+CVA MSeQ - third-party attributions
+
+GeneralUser GS v2.0.3
+Copyright and SoundFont by Chris Collins. License: see GeneralUser-GS-LICENSE.txt.
+The author permits use in software projects and notes that the origins of some
+contained samples are uncertain.
+https://github.com/mrbumpy409/GeneralUser-GS
+
+TinySoundFont v0.9
+Copyright (C) 2017-2025 Bernhard Schelling; based on SFZero by Steve Folta.
+License: MIT; see TinySoundFont-MIT.txt.
+https://github.com/schellingb/TinySoundFont
+
+Oboe 1.9.3
+Copyright Google LLC. License: Apache License 2.0; see Apache-2.0.txt.
+https://github.com/google/oboe
+
+Kotlin and AndroidX/Jetpack Compose
+License: Apache License 2.0; see Apache-2.0.txt.
+
+The Apache License 2.0 text is included from the Oboe project. Oboe's upstream
+repository does not contain a separate NOTICE file.
